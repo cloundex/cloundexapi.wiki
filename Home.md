@@ -15,4 +15,4 @@ IDEX中文官方电报群地址：  https://t.me/CloundEx_ex
 
 ## **Cloundex API接口文档**
 * [API说明文档](https://github.com/cloundex/cloundexapi/wiki/API-Document) 需发送api请求
-* [API Document(EN)](https://github.com/cloundex/cloundexapi/wiki/API-Document(EN))
+* [API Document(EN)](https://github.com/cloundex/cloundexapi/wiki/API-Document(EN)) Get the English version of the API
