@@ -2,7 +2,7 @@ Welcome to the cloundexapi wiki!
 
 ![cloundex](http://www.cloundex.com/images/v2/logo.png)
 
-##  # **Cloundex 公司简介**
+##  **Cloundex 公司简介**
 
 IDEX（i-cloud Exchange 云交所）数字资产交易所，将于新加坡时间2020年1月6日正式全球上线，并开放用户注册。IDEX 云交所正在打造的是一个优质的平台，基于线下板块运营，云端数据储存，双螺旋双引擎运作模式交易可通过资产区块交易，来保障用户资产，财富增值。
  
@@ -13,5 +13,5 @@ IDEX中文官方电报群地址：  https://t.me/CloundEx_ex
 
 感谢您对IDEX平台的支持，IDEX团队将持续不断地为您提供更优质的产品和服务，期待您最宝贵的意见。
 
-## # **Cloundex API接口文档**
+## **Cloundex API接口文档**
 API 说明文档 需发送api请求
